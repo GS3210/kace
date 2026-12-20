@@ -26,7 +26,7 @@ from torch.nn import functional as F
 from torch.distributions import Categorical
 from torch.nn.functional import embedding_bag
 from ucimlrepo import fetch_ucirepo
-# 0. 设置 GPU / CPU
+
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 
