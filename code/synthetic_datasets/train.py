@@ -26,7 +26,7 @@ from torch.nn import functional as F
 from torch.distributions import Categorical
 from torch.nn.functional import embedding_bag
 from ucimlrepo import fetch_ucirepo
-# 0. 设置 GPU / CPU
+
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 
@@ -225,3 +225,4 @@ for seed in [*range(0, 6), *range(10, 16), *range(20, 26), *range(30, 36), *rang
                 else:
                     ii+=1
     print(K_hat[-1])
+# Predict sample labels using the current model or a model trained with U_1=K*(just run again).
