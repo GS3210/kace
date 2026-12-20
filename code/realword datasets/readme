@@ -1,8 +1,0 @@
-Dataset: PANCAN RNA-Seq
-Number of samples: 801
-Number of features: 20,531
-File format: TXT
-File size: Approximately 196 MB
-
-**The original dataset is not included in this repository due to its large file size.**
-Users should obtain the original dataset from its corresponding source and place it in this directory before running the experiments.
