@@ -1,0 +1,4 @@
+The PANCAN RNA-Seq dataset contains 801 samples and 20,531 gene expression features, corresponding to 5 cancer types. 
+The resulting data matrix has a size of (801 × 20531).
+
+Due to its large file size (approximately 196 MB), the dataset is not included in this repository.
